@@ -78,6 +78,19 @@ test('the skill revokes only named records, never in bulk, and keeps internal ID
   assert.match(skill, /Leave out internal identifiers/)
 })
 
+test('the skill keeps the rules the cross-platform runs showed are needed', () => {
+  // Each line answers a failure seen in a host: no offer to clear records one by one, no internal
+  // identifiers in replies, case-exact filters checked, totals from SQL, dates from the server,
+  // and the answer in the reply rather than only in the reasoning.
+  assert.match(skill, /Do not offer to revoke them one by one or in batches either/)
+  assert.match(skill, /do not ask the user to confirm a list of everything to remove it/)
+  assert.match(skill, /record IDs such as `r_…`, write numbers such as `#12`, `ver`, `sv`/)
+  assert.match(skill, /Text values match exactly, case included/)
+  assert.match(skill, /report the number it returns rather than adding rows up yourself/)
+  assert.match(skill, /saveslot_today\(\)/)
+  assert.match(skill, /Give the answer in your reply itself/)
+})
+
 test('READMEs in English and Chinese, each saying the plugin is not made by Google', async () => {
   assert.match(await read('README.md'), /not made or endorsed by Google/)
   assert.match(await read('README.zh-CN.md'), /不是 Google 官方出品/)

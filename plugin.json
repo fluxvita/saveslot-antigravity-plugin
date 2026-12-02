@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "saveslot",
+  "displayName": "SaveSlot",
+  "description": "Your own records (spending, workouts, budgets, progress) in one place every agent shares, with sources and history.",
+  "version": "0.1.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "How much did I spend on food this month?",
+    "When did I last go for a run, and how far was it?",
+    "Add today's $4 coffee to my expenses."
+  ],
+  "author": { "name": "FluxVita", "url": "https://saveslot.ai" },
+  "homepage": "https://saveslot.ai",
+  "repository": "https://github.com/fluxvita/saveslot-antigravity-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["saveslot", "personal-data", "records", "mcp", "memory"]
+}

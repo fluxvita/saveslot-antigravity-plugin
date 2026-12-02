@@ -25,7 +25,7 @@ test('the manifest: name saveslot in kebab-case, display name SaveSlot, version,
   assert.match(plugin.version, /^\d+\.\d+\.\d+$/)
   assert.ok(plugin.description.length >= 40 && plugin.description.length <= 160, 'description: 40 to 160 characters')
   assert.equal(plugin.license, 'Apache-2.0')
-  assert.equal(plugin.author.name, 'FluxVita')
+  assert.equal(plugin.author.name, 'Fluxvita Corporation')
   assert.match(plugin.author.url, /^https:\/\//)
   assert.equal(plugin.repository, 'https://github.com/fluxvita/saveslot-antigravity-plugin')
 })

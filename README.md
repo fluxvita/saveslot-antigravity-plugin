@@ -7,7 +7,7 @@ Connect Google Antigravity to [SaveSlot](https://saveslot.ai): the spending, wor
 The plugin adds two things to the Antigravity app, Antigravity IDE and Antigravity CLI:
 
 - the SaveSlot MCP server (`https://api.saveslot.ai/mcp`), signed in with OAuth, no API key to copy;
-- a `saveslot` skill that tells Antigravity when SaveSlot fits, when to read, and when to offer to record.
+- a `saveslot` skill that tells Antigravity when SaveSlot fits, when to read, and when to record.
 
 This is a community plugin made by FluxVita. It is not made or endorsed by Google.
 
@@ -26,7 +26,8 @@ Then sign in: in Antigravity CLI, run `/plugin`, expand **saveslot** under **Ins
 ## How Antigravity uses it
 
 - **Reading**: when you ask about your own numbers, progress or past, or want a plan or summary built on them, it reads your records.
-- **Recording**: what you ask it to record or correct, it records. When you mention a new fact that fits one of your tables without asking, it asks first, in one short question.
+- **Recording**: what you ask it to record or correct, it records. When you mention a new fact that fits one of your tables, it records it without asking first and says in one line what it recorded, so you can have it changed or undone.
+- **In group chats**: anywhere other people can read the replies, it uses SaveSlot only when you ask for it there.
 - **Not recording**: questions, what-ifs, chat, and anything it only inferred stay out of your records. It never deletes in bulk; it undoes only entries you name one by one.
 
 You can see and revoke the connection on the Agents page at https://app.saveslot.ai. Uninstalling the plugin does not revoke it; do that there.

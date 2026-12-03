@@ -9,7 +9,7 @@
 - SaveSlot 的 MCP 服务（`https://api.saveslot.ai/mcp`），用 OAuth 登录，不用复制 API 密钥；
 - 一个 `saveslot` 技能，告诉 Antigravity 什么时候适合用 SaveSlot、什么时候查、什么时候提议记下来。
 
-这是 Fluxvita Corporation 做的社区插件，不是 Google 官方出品，也未经 Google 背书。
+这是 FluxVita Corporation 做的社区插件，不是 Google 官方出品，也未经 Google 背书。
 
 ## 安装
 

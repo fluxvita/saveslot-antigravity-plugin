@@ -10,7 +10,7 @@
     "When did I last go for a run, and how far was it?",
     "Add today's $4 coffee to my expenses."
   ],
-  "author": { "name": "Fluxvita Corporation", "url": "https://saveslot.ai" },
+  "author": { "name": "FluxVita Corporation", "url": "https://saveslot.ai" },
   "homepage": "https://saveslot.ai",
   "repository": "https://github.com/fluxvita/saveslot-antigravity-plugin",
   "license": "Apache-2.0",

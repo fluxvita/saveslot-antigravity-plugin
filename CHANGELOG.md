@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0
+
+- A fact the user mentions that fits one of their tables is recorded without asking first, and the reply says in one line what was recorded, so they can have it changed or undone. In a group chat, a channel, a meeting or anywhere else people other than the user can read the replies, the skill uses SaveSlot only when the user asks for it there, and replies with only what they asked for.
+
 ## 0.1.1
 
 - The skill: no offer to clear records one by one or in batches when asked to delete everything, no internal identifiers such as `r_…` or `#12` in replies, case-exact text filters checked, totals from `saveslot_sql`, today's date from the server, the answer in the reply.

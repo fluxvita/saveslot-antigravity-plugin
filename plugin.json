@@ -3,7 +3,7 @@
   "name": "saveslot",
   "displayName": "SaveSlot",
   "description": "Your own records (spending, workouts, budgets, progress) in one place every agent shares, with sources and history.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "How much did I spend on food this month?",

@@ -9,7 +9,7 @@ The plugin adds two things to the Antigravity app, Antigravity IDE and Antigravi
 - the SaveSlot MCP server (`https://api.saveslot.ai/mcp`), signed in with OAuth, no API key to copy;
 - a `saveslot` skill that tells Antigravity when SaveSlot fits, when to read, and when to record.
 
-This is a community plugin made by FluxVita. It is not made or endorsed by Google.
+This is a community plugin made by Fluxvita Corporation. It is not made or endorsed by Google.
 
 ## Install
 
